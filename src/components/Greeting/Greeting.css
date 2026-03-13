@@ -1,0 +1,8 @@
+.greeting {
+  font-size: 28px;
+  font-weight: 600;
+  padding: 15px 30px;
+  border-radius: 10px;
+  background: #2563eb;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
